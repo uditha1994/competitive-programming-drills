@@ -1,4 +1,4 @@
-[Home](../README.md) | [Previous session](../session-04-graphs/README.md)
+[Home](../README.md) | [Previous session](../session-04-graphs/README.md) | [Next session](../session-06-simulation-casework-adhoc/README.md)
 
 # Session 5: Rectangles, Bitwise Operations and Mixed Challenges
 
@@ -538,4 +538,4 @@ Binary search the distance. For a fixed distance, process the depots from left t
 
 ---
 
-[Home](../README.md) | [Previous session](../session-04-graphs/README.md)
+[Home](../README.md) | [Previous session](../session-04-graphs/README.md) | [Next session](../session-06-simulation-casework-adhoc/README.md)
