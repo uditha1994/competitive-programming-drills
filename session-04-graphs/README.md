@@ -1,4 +1,4 @@
-[Home](../README.md) | [Previous session](../session-03-prefix-sums/README.md)
+[Home](../README.md) | [Previous session](../session-03-prefix-sums/README.md) | [Next session](../session-05-rectangles-bitwise-challenges/README.md)
 
 # Session 4: Graphs and Flood Fill
 
@@ -441,4 +441,4 @@ Find the first year `t >= 1` in which the dry land forms **two or more** separat
 
 ---
 
-[Home](../README.md) | [Previous session](../session-03-prefix-sums/README.md)
+[Home](../README.md) | [Previous session](../session-03-prefix-sums/README.md) | [Next session](../session-05-rectangles-bitwise-challenges/README.md)
